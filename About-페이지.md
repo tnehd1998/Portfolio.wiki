@@ -1,14 +1,15 @@
-<img width="1920" alt="스크린샷 2022-03-02 오후 8 29 52" src="https://user-images.githubusercontent.com/72953316/156353583-06e5b809-e5ff-4862-b770-736cdc0a9504.png">
+<img width="1440" alt="스크린샷 2022-04-25 오전 11 31 52 2" src="https://user-images.githubusercontent.com/72953316/165011116-a0a17a54-ccc5-4fdc-8455-02d074fbc97a.png">
 
-<img width="1920" alt="스크린샷 2022-03-02 오후 8 31 13" src="https://user-images.githubusercontent.com/72953316/156353781-cc722770-da49-49a5-b74d-b8c0b688d820.png">
+<img width="1440" alt="스크린샷 2022-04-25 오전 11 32 15 2" src="https://user-images.githubusercontent.com/72953316/165011149-6b3fe3db-cf9b-44e6-9889-d0f534749399.png">
 
-<img width="1920" alt="스크린샷 2022-03-02 오후 8 32 01" src="https://user-images.githubusercontent.com/72953316/156354014-d3ec0f3f-56b2-4219-9516-a2c9284714f9.png">
+<img width="1440" alt="스크린샷 2022-04-25 오전 11 32 33 2" src="https://user-images.githubusercontent.com/72953316/165011172-a0c3c1d7-8814-4280-ad28-a1866677c7c6.png">
 
-<img width="1920" alt="스크린샷 2022-03-02 오후 8 32 38" src="https://user-images.githubusercontent.com/72953316/156354079-e50a84ff-55b6-4b90-8663-6b6d6c09018d.png">
+<img width="1440" alt="스크린샷 2022-04-25 오전 11 32 52(2)" src="https://user-images.githubusercontent.com/72953316/165011209-c4fd5b43-4aef-4067-9cba-e3e0b795db6b.png">
 
-<img width="1920" alt="스크린샷 2022-03-02 오후 8 33 00" src="https://user-images.githubusercontent.com/72953316/156354124-0b1bc9fd-5d5b-4df9-9b18-1130df91403b.png">
+<img width="1440" alt="스크린샷 2022-04-25 오전 11 33 06(2)" src="https://user-images.githubusercontent.com/72953316/165011214-2d61bd1e-e61c-4c94-b413-80ccb2e857d3.png">
 
-<img width="1920" alt="스크린샷 2022-03-02 오후 8 33 15" src="https://user-images.githubusercontent.com/72953316/156354155-d4334793-825f-459c-83e0-409cd0af49f3.png">
+<img width="1440" alt="스크린샷 2022-04-25 오전 11 33 16(2)" src="https://user-images.githubusercontent.com/72953316/165011225-36e2373a-befa-4768-bea2-3c953672bbc2.png">
+
 
 ### 다음과 같은 내용들을 나열하고 있습니다.
 1. 어떤 개발자인지 🥸
