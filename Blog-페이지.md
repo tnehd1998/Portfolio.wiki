@@ -1,4 +1,4 @@
-<img width="1920" alt="스크린샷 2022-04-25 오전 11 25 26" src="https://user-images.githubusercontent.com/72953316/165010561-bf5d9a88-a9a2-4d3f-b789-2b5cdbc44cdf.png">
+<img width="1440" alt="스크린샷 2022-04-25 오전 11 25 26 2" src="https://user-images.githubusercontent.com/72953316/165010730-47a93388-15af-4731-9921-99f93f50aab7.png">
 
 - 공유하고 싶은 좋은 글이나 영상을 나열한 페이지 입니다.
 - 스스로 생긴 질문에 대한 답변을 담고 있거나 직접 작성한 글의 목록입니다.
