@@ -1,8 +1,7 @@
 ## 🔌 다크 / 라이트 모드
 
-<img width="1920" alt="스크린샷 2022-03-02 오후 8 44 25" src="https://user-images.githubusercontent.com/72953316/156355679-0b84bd8a-8a3b-4a00-9c6e-c5de053e99a1.png">
+<img width="1440" alt="스크린샷 2022-04-25 오전 11 28 50 2" src="https://user-images.githubusercontent.com/72953316/165010859-f1acfdca-3082-47d6-8df5-0f2ed22db2ae.png">
 
-<img width="1920" alt="스크린샷 2022-03-02 오후 8 44 50" src="https://user-images.githubusercontent.com/72953316/156355719-d727a0c7-8947-455d-98bd-b990f7e4ea21.png">
-
+<img width="1440" alt="스크린샷 2022-04-25 오전 11 29 16 2" src="https://user-images.githubusercontent.com/72953316/165010885-92c53186-48cc-436e-82ae-64679ab03d07.png">
 
 - 모든 페이지에서 오른쪽 위의 다크 / 라이트 모드를 클릭하면 원하는 모드로 사용이 가능합니다.
